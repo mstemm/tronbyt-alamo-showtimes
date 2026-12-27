@@ -1,0 +1,8 @@
+---
+id: alamo-showtimes
+name: Alamo Showtimes
+summary: Alamo Drafthouse showtimes
+desc: Scrolling list of movies and showtimes at an Alamo Drafthouse theater.
+author: Mark
+supports2x: true
+category: entertainment
